@@ -25,9 +25,6 @@ version: 0.8.15
 # It is recommended to use it with quotes.
 appVersion: "v1.4.8"
 
-maintainers:
-  - name: nkz-soft
-
 sources:
   - https://github.com/Unleash/unleash-proxy
   - https://github.com/Unleash/helm-charts
