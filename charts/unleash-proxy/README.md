@@ -1,5 +1,24 @@
 # The Unleash Proxy
 
+> **Deprecated.** Unleash Proxy reached end of life on November 26, 2026.
+> See the [Proxy lifecycle](https://github.com/Unleash/unleash-proxy#lifecycle-status).
+
+## Migrate to Unleash Edge
+
+- For self-hosted Enterprise Edge, use the [unleash-edge chart](../unleash-edge/README.md)
+  with `image.repository` set to `unleashorg/unleash-edge-enterprise` and
+  `image.tag` set to the Enterprise Edge version you want to deploy. Follow the
+  [Enterprise Edge deployment guide](https://docs.getunleash.io/unleash-edge/deploy)
+  for licensing and configuration.
+- The default image in the [unleash-edge chart](../unleash-edge/README.md) runs
+  OSS Edge, which reaches end of life on December 31, 2026. See the
+  [Edge lifecycle](https://docs.getunleash.io/unleash-edge#unleash-edge-oss).
+
+Deploy Edge alongside Proxy, verify your SDKs can evaluate flags through the
+new endpoint, and then switch traffic over.
+
+## About Unleash Proxy
+
 The Unleash proxy offers a way to use Unleash in client-side applications, such as single-page and native apps.
 
 The Unleash proxy sits between the Unleash API and your client-side SDK and does the evaluation of feature toggles for your client-side SDK. This way, you can keep your configuration private and secure, while still allowing your client-side apps to use Unleash's features.
@@ -10,10 +29,10 @@ The proxy offers three important features:
 - **Security**: The proxy evaluates the features for the user on the server-side and by default only exposes results for features that are **enabled** for the specific user. No feature toggle configuration is ever shared with the user.
 - **Privacy**: If you run the proxy yourself, Unleash will never get any data on your end-users: no user ids, no IPs, no nothing.
 
-
 You can read more about the proxy [in the Unleash proxy reference documentation](https://docs.getunleash.io/reference/unleash-proxy).
 
 ## Prerequisites
+
 - Kubernetes 1.16+
 - Helm 3+
 

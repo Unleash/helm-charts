@@ -1,3 +1,6 @@
+WARNING: The unleash-proxy chart is deprecated. Unleash Proxy has reached end of life.
+See https://docs.getunleash.io/unleash-edge/deploy for Enterprise Edge deployment instructions.
+
 1. Get the application URL by running these commands:
 {{- if .Values.ingress.enabled }}
 {{- range $host := .Values.ingress.hosts }}
