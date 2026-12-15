@@ -2893,6 +2893,21 @@ entries:
   unleash-proxy:
   - apiVersion: v2
     appVersion: v1.4.8
+    created: "2026-12-15T10:18:07.931990133Z"
+    deprecated: true
+    description: A Helm chart for deploying Unleash Proxy to kubernetes
+    digest: 13657228374cec0df9102751aadcd7e3d710493b19a983cab1cd60d4d428f3d7
+    icon: https://docs.getunleash.io/img/logo.svg
+    name: unleash-proxy
+    sources:
+    - https://github.com/Unleash/unleash-proxy
+    - https://github.com/Unleash/helm-charts
+    type: application
+    urls:
+    - https://github.com/Unleash/helm-charts/releases/download/unleash-proxy-0.8.15/unleash-proxy-0.8.15.tgz
+    version: 0.8.15
+  - apiVersion: v2
+    appVersion: v1.4.8
     created: "2026-12-14T18:31:43.465785737Z"
     description: A Helm chart for deploying Unleash Proxy to kubernetes
     digest: 7fe23ed9c8e76a72dff26c6880d9185d0ade99e3a484b27bbbc441edada38615
@@ -3291,4 +3306,4 @@ entries:
     urls:
     - https://github.com/Unleash/helm-charts/releases/download/unleash-proxy-0.1.0/unleash-proxy-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-14T18:31:43.466325382Z"
+generated: "2026-12-15T10:18:07.932450626Z"
