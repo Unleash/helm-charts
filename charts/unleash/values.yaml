@@ -198,6 +198,15 @@ readinessProbe:
   periodSeconds: 10
   successThreshold: 5
 
+lifecycle:
+  {}
+  # preStop:
+  #   exec:
+  #     command:
+  #       - /bin/sh
+  #       - -c
+  #       - sleep 30
+
 replicaCount: 2
 
 resources:
@@ -260,6 +269,8 @@ postgresql:
 
 podSecurityContext: {}
   # fsGroup: 2000
+
+terminationGracePeriodSeconds:
 
 securityContext: {}
   # capabilities:

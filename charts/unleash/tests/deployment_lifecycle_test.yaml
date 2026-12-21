@@ -1,0 +1,34 @@
+suite: deployment lifecycle
+templates:
+  - templates/deployment.yaml
+release:
+  name: test-release
+tests:
+  - it: renders neither lifecycle nor terminationGracePeriodSeconds by default
+    asserts:
+      - notExists:
+          path: spec.template.spec.terminationGracePeriodSeconds
+      - notExists:
+          path: spec.template.spec.containers[0].lifecycle
+
+  - it: renders terminationGracePeriodSeconds when set
+    set:
+      terminationGracePeriodSeconds: 60
+    asserts:
+      - equal:
+          path: spec.template.spec.terminationGracePeriodSeconds
+          value: 60
+
+  - it: renders the lifecycle hooks on the unleash container when set
+    set:
+      lifecycle:
+        preStop:
+          exec:
+            command: ["/bin/sh", "-c", "sleep 30"]
+    asserts:
+      - equal:
+          path: spec.template.spec.containers[0].lifecycle
+          value:
+            preStop:
+              exec:
+                command: ["/bin/sh", "-c", "sleep 30"]
