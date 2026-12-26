@@ -66,3 +66,7 @@ _See [helm upgrade](https://helm.sh/docs/helm/helm_upgrade/) for command documen
 ## Configuration
 
 See description of configuration in the values.yaml
+
+Set `priorityClassName` to the name of an existing Kubernetes `PriorityClass`
+to assign it to the Unleash pods. By default, the chart omits this field from
+the pod template. See [example values](examples/priorityClassName.yaml).
