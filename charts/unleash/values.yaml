@@ -190,6 +190,9 @@ deploymentAnnotations: {}
 
 podAnnotations: {}
 
+# Name of an existing Kubernetes PriorityClass for the Unleash pods.
+priorityClassName: ""
+
 readinessProbe:
   enabled: true
   path: /health
